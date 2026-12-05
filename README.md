@@ -1,8 +1,8 @@
 # Wordfall
 
-[![make.fun · word-game-20261205](https://make.fun/badge/word-game-20261205.svg)](https://make.fun/bounty/word-game-20261205?utm_source=github&utm_medium=readme&utm_campaign=word-game-20261205)
-[![rank](https://make.fun/badge/word-game-20261205/Mas1wei1993/word-game-20261205/rank.svg)](https://make.fun/bounty/word-game-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=word-game-20261205)
-[![reward](https://make.fun/badge/word-game-20261205/Mas1wei1993/word-game-20261205/reward.svg)](https://make.fun/bounty/word-game-20261205?utm_source=github&utm_medium=readme&utm_campaign=word-game-20261205)
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Mas1wei1993/word-game-20261205/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Mas1wei1993/word-game-20261205/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
 
 Letters rain from the sky into seven columns. You spell words from the falling tiles before any column fills to the top. A small, complete, original word game — no install, no network, no account.
 
@@ -54,4 +54,4 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=33av376d&utm_source=github&utm_medium=readme&utm_campaign=word-game-20261205) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=33av376d&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
