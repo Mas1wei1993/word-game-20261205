@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordfall — letters rain, you make the words</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <h1>WORDFALL</h1>
+      <p class="tagline">Letters rain from the sky. Catch them in words before the columns fill up.</p>
+    </div>
+    <div class="hud">
+      <div class="stat"><span class="label">Score</span><span class="value" id="score">0</span></div>
+      <div class="stat"><span class="label">Best</span><span class="value" id="best">0</span></div>
+      <div class="stat"><span class="label">Level</span><span class="value" id="level">1</span></div>
+      <div class="stat"><span class="label">Words</span><span class="value" id="words-found">0</span></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="board-wrap">
+      <div id="combo" class="combo">Combo &times;1.0</div>
+      <div id="board" aria-label="Letter board"></div>
+      <div id="message" class="message">Pick a word, then press Enter.</div>
+      <div class="controls">
+        <button id="submit-btn" class="btn primary">Submit word (Enter)</button>
+        <button id="clear-btn" class="btn">Clear (Esc)</button>
+        <button id="howto-btn" class="btn">How to play</button>
+        <button id="new-btn" class="btn">New game</button>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="panel">
+        <h2>Next letters</h2>
+        <p class="hint">These fall next — plan your word around them.</p>
+        <div id="next-letters" class="next-letters"></div>
+      </div>
+      <div class="panel">
+        <h2>Words you found</h2>
+        <ul id="found-list" class="found-list"><li class="empty">None yet — your words will rain here.</li></ul>
+      </div>
+      <div class="panel">
+        <h2>Scoring</h2>
+        <p class="hint">Rare letters pay more. Longer words multiply. Chain valid words in a row to raise your combo.</p>
+        <table class="values">
+          <tr><td>1 pt</td><td>A E I O U L N S T R</td></tr>
+          <tr><td>2 pts</td><td>D G</td></tr>
+          <tr><td>3 pts</td><td>B C M P</td></tr>
+          <tr><td>4 pts</td><td>F H V W Y</td></tr>
+          <tr><td>5 pts</td><td>K</td></tr>
+          <tr><td>8 pts</td><td>J X</td></tr>
+          <tr><td>10 pts</td><td>Q Z</td></tr>
+        </table>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Start screen: rules, controls and the twist, all on screen. -->
+  <div id="start-screen" class="overlay">
+    <div class="card">
+      <h1 class="big">WORDFALL</h1>
+      <p class="big-tag">The word game where the letters rain.</p>
+      <h2>How to play</h2>
+      <ol class="rules">
+        <li><strong>Letters rain</strong> into 7 columns, one tile at a time. The rain gets faster as you level up.</li>
+        <li><strong>Click or tap tiles</strong> that touch — up, down, sideways or diagonally — to spell a word of <strong>3 or more letters</strong>.</li>
+        <li><strong>Press Enter or Submit</strong> to bank it. Valid words clear, the tiles above drop down, and you score.</li>
+        <li><strong>Chain words in a row</strong> to raise your combo multiplier. One wrong word resets it.</li>
+        <li><strong>Don't let any column fill to the top</strong> — a full column ends the game.</li>
+      </ol>
+      <h2>Controls</h2>
+      <p class="controls-text">Mouse / touch: click tiles to select &middot; <b>Enter</b> submit &middot; <b>Esc</b> clear selection &middot; <b>Backspace</b> undo last tile</p>
+      <p class="twist"><strong>The twist:</strong> the board never stops filling. You are not racing a clock — you are racing the rain, so every word is also a rescue: clearing low tiles buys the columns room to breathe.</p>
+      <button id="start-btn" class="btn primary big-btn">Start playing</button>
+      <p class="fine">2,000+ common English words, checked offline. No account, no network, no ads.</p>
+    </div>
+  </div>
+
+  <!-- Game over screen. -->
+  <div id="end-screen" class="overlay hidden">
+    <div class="card">
+      <h1 class="big">RAINED OUT</h1>
+      <p class="big-tag">A column filled to the top.</p>
+      <div class="final-stats">
+        <div class="stat"><span class="label">Final score</span><span class="value" id="final-score">0</span></div>
+        <div class="stat"><span class="label">Best</span><span class="value" id="final-best">0</span></div>
+        <div class="stat"><span class="label">Words found</span><span class="value" id="final-words">0</span></div>
+        <div class="stat"><span class="label">Longest word</span><span class="value" id="final-longest">—</span></div>
+        <div class="stat"><span class="label">Level reached</span><span class="value" id="final-level">1</span></div>
+      </div>
+      <p id="final-line" class="final-line"></p>
+      <button id="again-btn" class="btn primary big-btn">Play again</button>
+    </div>
+  </div>
+
+  <div id="float-layer"></div>
+</div>
+
+<script src="words.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
